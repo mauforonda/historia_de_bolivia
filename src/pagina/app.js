@@ -63,7 +63,7 @@ function contenido(el) {
   const icono = copia.querySelector(".esquina");
   if (icono) {
     icono.className = `accion ${icono.classList.contains("libre") ? "libre" : "ficha"}`;
-    icono.textContent = icono.title;
+    icono.textContent = icono.getAttribute("aria-label") || icono.title;
   }
   const caja = document.createElement("div");
   caja.append(...copia.childNodes);

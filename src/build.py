@@ -106,7 +106,7 @@ def etiqueta_a(sopa, clase, href, texto="", titulo=None):
     a = sopa.new_tag("a", href=href, attrs={"class": clase, "target": "_blank", "rel": "noopener"})
     a.string = texto
     if titulo:
-        a["title"] = a["aria-label"] = titulo
+        a["aria-label"] = titulo
     return a
 
 
@@ -219,10 +219,16 @@ def construye():
         indice.append("</li>")
     indice.append('<li><a href="#referencias">Referencias</a></li></ol>')
 
+    total_refs = len(refs)
+    total_libre = sum(1 for r in refs.values() if enlace(r)[0] == "libre")
+    pct_libre = str(round(total_libre / total_refs * 100)) if total_refs else "0"
+
     pagina = (PAGINA / "plantilla.html").read_text(encoding="utf-8")
     valores = {
         "titulo": meta["title"],
         "autores": autores + nota_inicial,
+        "total_refs": str(total_refs),
+        "pct_libre": pct_libre,
         "indice": "".join(indice),
         "cuerpo": str(sopa),
         "referencias": str(biblio),

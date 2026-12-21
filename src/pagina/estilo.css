@@ -23,9 +23,10 @@ body {
 }
 a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 
-header { max-width: 46rem; margin: 0 auto; padding: 7rem 1.5rem 4rem; text-align: center; }
+header { max-width: 46rem; margin: 0 auto; padding: 7rem 1.5rem 2.5rem; text-align: center; }
 h1 { margin: 0.5rem 0 1rem; font-size: clamp(2.25rem, 6vw, 3.5rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.025em; }
-.antetitulo, .autores { margin: 0; color: var(--tenue); font-size: 0.875rem; }
+.antetitulo, .autores, .resumen { margin: 0; color: var(--tenue); font-size: 0.875rem; }
+.resumen { margin: 2.5rem 0 0; font-size: 0.75rem; line-height: 1.5; opacity: 0.8; }
 
 .marco { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 42rem) minmax(0, 1fr); padding: 0 1.5rem; }
 main { grid-column: 2; padding-bottom: 8rem; }
