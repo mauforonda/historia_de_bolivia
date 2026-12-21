@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{titulo}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..600;1,14..32,400..600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<button id="abrir-indice" type="button" aria-controls="indice" aria-expanded="false">Índice</button>
+<header>
+  <p class="antetitulo">Historia de Bolivia · 7ª edición (2025)</p>
+  <h1>{{titulo}}</h1>
+  <p class="autores">{{autores}}</p>
+</header>
+<div class="marco">
+  <nav id="indice" aria-label="Índice">{{indice}}</nav>
+  <main>
+    {{cuerpo}}
+    <section id="referencias" class="level2">
+      <h2>Referencias</h2>
+      {{referencias}}
+    </section>
+    {{notas}}
+  </main>
+</div>
+<div id="tarjeta" role="tooltip"></div>
+</body>
+</html>
