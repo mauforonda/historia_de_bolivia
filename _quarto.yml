@@ -32,3 +32,6 @@ format:
     anchor-sections: true
     footnotes-hover: true
     citation-hover: true
+    link-citations: true
+    citation-location: margin
+    reference-location: margin
