@@ -3448,11 +3448,14 @@
     </group>
   </macro>
   <macro name="source-DOI-URL">
-    <group delimiter=". ">
-      <text prefix="https://doi.org/" variable="DOI"/>
-      <text variable="URL"/>
-      <text variable="note"/>
-    </group>
+    <choose>
+      <if variable="URL">
+        <text variable="URL"/>
+      </if>
+      <else>
+        <text prefix="https://doi.org/" variable="DOI"/>
+      </else>
+    </choose>
   </macro>
   <!-- 5. Notes -->
   <!-- TODO: add variables for distributor and exhibitions if available in CSL -->

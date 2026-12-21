@@ -2,6 +2,8 @@ project:
   type: website
   render:
     - index.md
+  post-render:
+    - enlaces.py
 
 website:
   title: "Ensayo bibliográfico"
@@ -30,6 +32,3 @@ format:
     anchor-sections: true
     footnotes-hover: true
     citation-hover: true
-    link-citations: true
-    citation-location: margin
-    reference-location: margin

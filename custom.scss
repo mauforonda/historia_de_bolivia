@@ -15,3 +15,18 @@ nav li,
     word-wrap: break-word;
   }
 }
+
+// Enlaces externos de la bibliografía: discretos, con etiqueta explícita.
+.enlace-ficha,
+.enlace-libre {
+  font-size: 0.85em;
+  opacity: 0.75;
+  white-space: nowrap;
+}
+
+// Referencia del texto enlazada a su entrada bibliográfica.
+a.cita-ref {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.15em;
+}
